@@ -18,7 +18,7 @@ const Header = ({ siteTitle }) => (
         textDecoration: `none`,
       }}
     >
-      {siteTitle}
+      Adam Falk
     </Link>
     <img
       alt="Gatsby logo"
